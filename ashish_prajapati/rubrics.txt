@@ -1,0 +1,35 @@
+R1. The submission includes a ZIP archive named BlackVault_RaidSharePro.zip.
+R2. The ZIP archive contains index.html, style.css, script.js.
+R3. The ZIP archive contains BlackVault_ItemDatabase.json in a data/ subfolder.
+R4. The ZIP archive contains BlackVault_RolePresets.json in a data/ subfolder.
+R5. The application opens without console errors (assets present).
+R6. User can select squad size from 2, 3, 4, or 5 players.
+R7. Changing squad size dynamically creates exactly that many player rows.
+R8. Each player row includes name input, weight input (default 1.0), and tip input (default 0).
+R9. Weight inputs accept decimals (step 0.1, range 0.1–3.0).
+R10. Loot entry system has autocomplete matching item names from the JSON database.
+R11. Selecting an item from autocomplete pre‑fills value per unit (user may override).
+R12. User can add item with quantity (≥1) and positive value.
+R13. Added items display name, quantity, total value, and remove button.
+R14. Removing an item updates total loot value.
+R15. Total loot value recalculates after every addition or removal.
+R16. Carry fee percentage input (0–100%, default 0) is present.
+R17. Carry fee amount = total loot × (fee%/100) is deducted correctly.
+R18. Settlement dashboard shows gross loot, fee amount, total tips, net loot.
+R19. Settlement dashboard shows final share per player calculated as (netLoot / sum(weights)) × playerWeight + playerTip.
+R20. All currency values rounded to nearest whole number (no decimals).
+R21. If net loot ≤ 0, a warning is shown and all shares set to zero.
+R22. Discord Export button generates plain text summary including gross, fee, tips, net, each player’s final share.
+R23. The Discord summary includes player names and contribution weights.
+R24. Save Session button stores current session (players, items, fee, tips) in localStorage.
+R25. View History button displays list of past sessions (by timestamp).
+R26. Clicking a past session re‑loads all data into the current UI.
+R27. Session history persists after browser restart.
+R28. Layout is responsive: on mobile (≤767px) inputs stack vertically.
+R29. Buttons are touch‑friendly (minimum 44×44px tap target on mobile).
+R30. Application uses vanilla JavaScript (no external libraries or CDNs).
+R31. Application works offline (no internet required after first download).
+R32. JSON assets load via relative paths (no hard‑coded absolute URLs).
+R33. No placeholder text (e.g., [insert], TODO) appears in the UI.
+R34. Default role weights (Scout 1.2, Support 1.0, Carrier 0.9) are pre‑loaded from JSON.
+R35. The ZIP file name is exactly BlackVault_RaidSharePro.zip.
